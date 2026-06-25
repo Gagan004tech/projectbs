@@ -1,0 +1,7 @@
+fund_name,date,transaction_type,amount,state,kyc_status
+Axis_Bluechip,2026-06-01,SIP,5000,Karnataka,Verified
+HDFC_Top_100_Direct,2026-06-05,Lumpsum,10000,Kerala,Pending
+ICICI_Bluechip,2026-06-10,Redemption,3000,Tamil Nadu,Verified
+Kotak_Bluechip,2026-06-15,SIP,2000,Maharashtra,Rejected
+Nippon_Large_Cap,2026-06-20,Lumpsum,8000,Delhi,Verified
+SBI_Bluechip,2026-06-22,SIP,6000,Goa,Pending
