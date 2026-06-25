@@ -1,0 +1,19 @@
+# Ignore Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# Ignore temporary notebooks
+Untitled.ipynb
+untitled.py
+
+# Ignore raw data files (keep only cleaned ones in data/processed/)
+data/raw/
+
+# Ignore Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Ignore system files
+.DS_Store
+Thumbs.db
